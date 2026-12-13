@@ -1,4 +1,4 @@
-# Estudios de vivienda: Canadá (2048 estudios abiertos de Aptología)
+# Estudios de vivienda: Canadá (2049 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-canada-94125/
 
@@ -961,6 +961,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Burnaby (Canadá) vs Gijón (España): Burnaby (Canadá) es 2,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/comparar-venta-burnaby-ca-vs-gijon-es.html) | <https://www.aptologia.com/estudios/comparar-venta-burnaby-ca-vs-gijon-es> |
 | [Venta en Burnaby (Canadá) vs Guayaquil (Ecuador): Burnaby (Canadá) es 3,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/comparar-venta-burnaby-ca-vs-guayaquil-ec.html) | <https://www.aptologia.com/estudios/comparar-venta-burnaby-ca-vs-guayaquil-ec> |
 | [Venta en Burnaby (Canadá) vs Junín (Argentina): Burnaby (Canadá) es 5,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/comparar-venta-burnaby-ca-vs-junin-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-burnaby-ca-vs-junin-ar> |
+| [Venta en Burnaby (Canadá) vs Kamloops (Canadá): Burnaby (Canadá) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/comparar-venta-burnaby-vs-kamloops.html) | <https://www.aptologia.com/estudios/comparar-venta-burnaby-vs-kamloops> |
 | [Venta en Burnaby (Canadá) vs La Serena (Chile): Burnaby (Canadá) es 3,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/comparar-venta-burnaby-ca-vs-la-serena-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-burnaby-ca-vs-la-serena-cl> |
 | [Venta en Burnaby (Canadá) vs Lacar (Argentina): Burnaby (Canadá) es 2,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/comparar-venta-burnaby-ca-vs-lacar-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-burnaby-ca-vs-lacar-ar> |
 | [Venta en Burnaby (Canadá) vs Lanús (Argentina): Burnaby (Canadá) es 7,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/comparar-venta-burnaby-ca-vs-lanus-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-burnaby-ca-vs-lanus-ar> |
