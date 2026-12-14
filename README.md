@@ -1,4 +1,4 @@
-# Estudios de vivienda: Canadá (2392 estudios abiertos de Aptología)
+# Estudios de vivienda: Canadá (2393 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-canada-94125/
 
@@ -532,6 +532,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Casas en venta en V9w, Campbell River (Canadá): precio mediano C$ 744.900, C$ 4.161 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/precio-casas-venta-v9w-campbell-river-canada.html) | <https://www.aptologia.com/estudios/precio-casas-venta-v9w-campbell-river-canada> |
 | [Casas en venta en V9x, Nanaimo (Canadá): precio mediano C$ 839.000, C$ 4.564 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/precio-casas-venta-v9x-nanaimo-canada.html) | <https://www.aptologia.com/estudios/precio-casas-venta-v9x-nanaimo-canada> |
 | [Casas en venta en V9y, Port Alberni (Canadá): precio mediano C$ 664.450, C$ 3.729 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/precio-casas-venta-v9y-port-alberni-canada.html) | <https://www.aptologia.com/estudios/precio-casas-venta-v9y-port-alberni-canada> |
+| [Casas en venta en V9z, Sooke (Canadá): precio mediano C$ 924.000, C$ 5.198 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/precio-casas-venta-v9z-sooke-canada.html) | <https://www.aptologia.com/estudios/precio-casas-venta-v9z-sooke-canada> |
 | [Casas en venta en Vancouver (Canadá): precio mediano C$ 2.088.000, C$ 10.569 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/precio-casas-venta-vancouver-canada.html) | <https://www.aptologia.com/estudios/precio-casas-venta-vancouver-canada> |
 | [Casas en venta en Vernon (Canadá): precio mediano C$ 844.900, C$ 4.124 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/precio-casas-venta-vernon-canada.html) | <https://www.aptologia.com/estudios/precio-casas-venta-vernon-canada> |
 | [Casas en venta en Victoria (Canadá): precio mediano C$ 1.287.000, C$ 6.604 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/precio-casas-venta-victoria-canada.html) | <https://www.aptologia.com/estudios/precio-casas-venta-victoria-canada> |
