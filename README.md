@@ -1,4 +1,4 @@
-# Estudios de vivienda: Canadá (2391 estudios abiertos de Aptología)
+# Estudios de vivienda: Canadá (2392 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-canada-94125/
 
@@ -190,6 +190,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Apartamentos en venta en Kamloops (Canadá): precio mediano C$ 472.500, C$ 3.886 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/precio-apartamentos-venta-kamloops-canada.html) | <https://www.aptologia.com/estudios/precio-apartamentos-venta-kamloops-canada> |
 | [Apartamentos en venta en Kelowna (Canadá): precio mediano C$ 549.900, C$ 5.088 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/precio-apartamentos-venta-kelowna-canada.html) | <https://www.aptologia.com/estudios/precio-apartamentos-venta-kelowna-canada> |
 | [Apartamentos en venta en Langford (Canadá): precio mediano C$ 562.450, C$ 6.234 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/precio-apartamentos-venta-langford-canada.html) | <https://www.aptologia.com/estudios/precio-apartamentos-venta-langford-canada> |
+| [Apartamentos en venta en Maple Ridge (Canadá): precio mediano C$ 599.900, C$ 5.416 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/precio-apartamentos-venta-maple-ridge-canada.html) | <https://www.aptologia.com/estudios/precio-apartamentos-venta-maple-ridge-canada> |
 | [Apartamentos en venta en Mission (Canadá): precio mediano C$ 499.900, C$ 4.580 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/precio-apartamentos-venta-mission-canada.html) | <https://www.aptologia.com/estudios/precio-apartamentos-venta-mission-canada> |
 | [Apartamentos en venta en Nanaimo (Canadá): precio mediano C$ 465.000, C$ 4.719 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/precio-apartamentos-venta-nanaimo-canada.html) | <https://www.aptologia.com/estudios/precio-apartamentos-venta-nanaimo-canada> |
 | [Apartamentos en venta en New Westminster (Canadá): precio mediano C$ 599.000, C$ 6.890 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/precio-apartamentos-venta-new-westminster-canada.html) | <https://www.aptologia.com/estudios/precio-apartamentos-venta-new-westminster-canada> |
