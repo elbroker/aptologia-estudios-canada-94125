@@ -1,4 +1,4 @@
-# Estudios de vivienda: Canadá (2857 estudios abiertos de Aptología)
+# Estudios de vivienda: Canadá (2858 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-canada-94125/
 
@@ -2434,6 +2434,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en V3h, Port Moody (Canadá) por número de habitaciones: de C$ 569.500 (estudio o 1 habitación) a C$ 1.884.000 (4 o más habitaciones) (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/precio-por-habitaciones-venta-v3h-port-moody-canada.html) | <https://www.aptologia.com/estudios/precio-por-habitaciones-venta-v3h-port-moody-canada> |
 | [Venta en V3h, Port Moody (Canadá) por tamaño: el m² cuesta C$ 9.077 en 40 a 69 m² y C$ 6.282 en 150 m² o más (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/precio-por-tamano-venta-v3h-port-moody-canada.html) | <https://www.aptologia.com/estudios/precio-por-tamano-venta-v3h-port-moody-canada> |
 | [Venta en V3h, Port Moody (Canadá) según el número de baños: el m² va de C$ 6.434 (3 baños o más) a C$ 8.649 (1 baño) (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/precio-por-banos-venta-v3h-port-moody-canada.html) | <https://www.aptologia.com/estudios/precio-por-banos-venta-v3h-port-moody-canada> |
+| [Venta en V3h, Port Moody (Canadá): precio mediano C$ 899.000 y C$ 7.854 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/indice-precios-venta-v3h-port-moody-canada.html) | <https://www.aptologia.com/estudios/indice-precios-venta-v3h-port-moody-canada> |
 | [Venta en V3j, Coquitlam (Canadá) por número de habitaciones: de C$ 527.000 (estudio o 1 habitación) a C$ 1.899.000 (4 o más habitaciones) (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/precio-por-habitaciones-venta-v3j-coquitlam-canada.html) | <https://www.aptologia.com/estudios/precio-por-habitaciones-venta-v3j-coquitlam-canada> |
 | [Venta en V3j, Coquitlam (Canadá) por tamaño: el m² cuesta C$ 9.781 en 40 a 69 m² y C$ 6.919 en 150 m² o más (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/precio-por-tamano-venta-v3j-coquitlam-canada.html) | <https://www.aptologia.com/estudios/precio-por-tamano-venta-v3j-coquitlam-canada> |
 | [Venta en V3j, Coquitlam (Canadá) según el número de baños: el m² va de C$ 7.170 (3 baños o más) a C$ 9.581 (1 baño) (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-94125/precio-por-banos-venta-v3j-coquitlam-canada.html) | <https://www.aptologia.com/estudios/precio-por-banos-venta-v3j-coquitlam-canada> |
